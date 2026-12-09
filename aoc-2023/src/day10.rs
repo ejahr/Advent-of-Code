@@ -2,7 +2,7 @@ use std::fs;
 use array2d::Array2D;
 
 fn array2d_from_input() -> Array2D<char> {
-    let input = fs::read_to_string("input/day10.txt").unwrap();
+    let input = fs::read_to_string("../input/day10.txt").unwrap();
     let num_rows = input.lines().count();
     let num_col = input.lines().next().unwrap().len() + 2;
 

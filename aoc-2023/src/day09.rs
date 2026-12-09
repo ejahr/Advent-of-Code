@@ -61,11 +61,11 @@ fn get_next_value(history: &Vec<i64>, coefficients: &Vec<i64>) -> i64 {
 }
 
 pub fn solve_part1() -> i64 {
-    let input = fs::read_to_string("input/day09.txt").unwrap();
+    let input = fs::read_to_string("../input/day09.txt").unwrap();
     get_sum_of_next_values(&input)
 }
 
 pub fn solve_part2() -> i64 {
-    let input = fs::read_to_string("input/day09.txt").unwrap();
+    let input = fs::read_to_string("../input/day09.txt").unwrap();
     get_sum_of_previous_values(&input)
 }
